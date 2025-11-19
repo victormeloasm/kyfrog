@@ -228,35 +228,10 @@ Internally, the KyFrog core also supports KEM-style encapsulation/decapsulation 
 
 ---
 
-## Repository Layout
-
-Suggested layout:
-
-```text
-KyFrog/
-  README.md
-  Makefile
-  assets/
-    logo.png
-  include/
-    kyfrog_paranoid.hpp
-    kyfrog_paranoid_params.hpp
-  src/
-    kyfrog_paranoid_core.cpp
-    kyfrog_paranoid_main.cpp
-  bin/
-    kyfrog          # built binary (after `make`)
-  tools/
-    kyfrog_article_plots.py
-    kyfrog_paranoid_report.txt
-    kyfrog_runinfo.txt
-    kyfrog_summary.txt
-```
-
 * `include/` – public headers for the KyFrog C++ core.
 * `src/` – implementation files.
 * `bin/` – contains the compiled `kyfrog` CLI tool.
-* `tools/` – helper scripts and logs for the article.
+
 
 ---
 
@@ -438,6 +413,3 @@ Planned / possible future work:
 
 
 
-
-```
-```
