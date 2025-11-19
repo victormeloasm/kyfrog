@@ -1,0 +1,47 @@
+KyFrog-1024-1103-Paranoid — Relatório de KeyGen
+===============================================
+
+== Parâmetros ==
+n                 = 1024
+k                 = 1
+q                 = 1103
+sigma_s           = 1.4
+sigma_e           = 1.4
+alpha = sigma/q   = 0.001269265639165911
+classical_bits    = 325.3
+quantum_bits      = 325.3
+bits_per_coeff    = 11
+poly_bytes_u16    = 2048
+poly_bytes_packed = 1408
+
+== RNG e KDF ==
+RNG base          = libsodium.randombytes_buf (fallback secrets.token_bytes)
+DRBG              = CTR-DRBG AES-256 (seedlen=48)
+KDF               = BLAKE3
+seed_material_hex = ba4b4716a88e3d8e8177877ef019ab3ebadcfa805cd4975b988ab6bc2792a63bbdc93b08f54a7751212d9189bf3c74d9
+master_seed_hex   = 0ccdc6a9eabcb29b8d3d0ac692dfe386f5870c777df50b32ac692c6d4e3e41dc
+seedA_hex         = 983a101eae0f3dec961159fd0d6ec9c7512bd14dd580781ed7de149ef47edc7d
+seed_s_hex        = 64550786bc8d14cbf3e56df114922c70180afd98059874390a9bfa949f3f8d10
+seed_e_hex        = 2a38b3ac3b5e6b2321deafcc5cfa008c8e2dd0d34edf3c29ff74a1e7abcb1943
+
+== Public Key (estrutura interna) ==
+seedA (len)       = 32 bytes
+seedA (hex)       = 983a101eae0f3dec961159fd0d6ec9c7512bd14dd580781ed7de149ef47edc7d
+t.shape           = (1024,)
+t.dtype           = uint16
+t.min, t.max      = 0, 1099
+t[0:16]           = [428, 303, 1047, 813, 279, 536, 699, 56, 673, 423, 648, 110, 61, 926, 740, 308]
+pk_bytes_len      = 1440 bytes (seedA + t_packed)
+
+== Secret Key (estrutura interna) ==
+s.shape           = (1024,)
+s.dtype           = uint16
+s.min, s.max      = 0, 1102
+s[0:16]           = [0, 0, 0, 1102, 0, 1102, 1102, 1, 0, 2, 1, 1, 0, 1101, 1102, 1]
+sk_bytes_len      = 2048 bytes (s em uint16)
+
+== Arquivos gerados ==
+kyfrog_paranoid_report.txt   (este arquivo)
+kyfrog_paranoid_pub.pem      (chave pública PEM)
+kyfrog_paranoid_priv.pem     (chave privada PEM)
+kyfrog_paranoid.priv         (chave privada binária crua)

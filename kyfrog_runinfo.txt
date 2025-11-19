@@ -1,0 +1,288 @@
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:30:09
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: a207a303c99887b9bdf45e4e68f82df3
+n: 1024
+k: 1
+q_min: 77000
+q_max: 77999
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 20.0014
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:30:29
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: a207a303c99887b9bdf45e4e68f82df3
+n: 1024
+k: 1
+q_min: 77000
+q_max: 77999
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 40.0025
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:31:28
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: a207a303c99887b9bdf45e4e68f82df3
+n: 1024
+k: 1
+q_min: 77000
+q_max: 77999
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 60.0038
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:31:48
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: a207a303c99887b9bdf45e4e68f82df3
+n: 1024
+k: 1
+q_min: 77000
+q_max: 77999
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 80.0049
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:34:21
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: c591091ee190614ec8ad03a001a44e8d
+n: 1024
+k: 1
+q_min: 1
+q_max: 1500
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 20.0011
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:34:41
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: c591091ee190614ec8ad03a001a44e8d
+n: 1024
+k: 1
+q_min: 1
+q_max: 1500
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 40.0021
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:35:01
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: c591091ee190614ec8ad03a001a44e8d
+n: 1024
+k: 1
+q_min: 1
+q_max: 1500
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 60.0031
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:35:21
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: c591091ee190614ec8ad03a001a44e8d
+n: 1024
+k: 1
+q_min: 1
+q_max: 1500
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 80.0042
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:35:41
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: c591091ee190614ec8ad03a001a44e8d
+n: 1024
+k: 1
+q_min: 1
+q_max: 1500
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 100.005
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:36:01
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: c591091ee190614ec8ad03a001a44e8d
+n: 1024
+k: 1
+q_min: 1
+q_max: 1500
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 0
+elapsed_seconds: 120.006
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:37:08
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: 0379b6470198630e717ed5b497889487
+n: 1024
+k: 1
+q_min: 1
+q_max: 15000
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 2
+elapsed_seconds: 20.0013
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:37:28
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: 0379b6470198630e717ed5b497889487
+n: 1024
+k: 1
+q_min: 1
+q_max: 15000
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 2
+elapsed_seconds: 40.0023
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:37:48
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: 0379b6470198630e717ed5b497889487
+n: 1024
+k: 1
+q_min: 1
+q_max: 15000
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 2
+elapsed_seconds: 60.0034
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:41:55
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: 63ee91b9181c506ba105c3f45b5148ba
+n: 1024
+k: 1
+q_min: 1
+q_max: 20000
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 2248
+elapsed_seconds: 60.0017
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 08:50:59
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: 83d4cb249ef7ac095f5d97f9b78bdca8
+n: 1024
+k: 1
+q_min: 1000
+q_max: 20999
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 2192
+elapsed_seconds: 60.0015
+
+=== KyFrog Hunter Run ===
+datetime: 2025-11-18 09:01:16
+os: linux
+compiler: clang 20.1.2
+cpu_model: AMD Ryzen 9 5950X 16-Core Processor
+logical_cores: 32
+run_id: 83d4cb249ef7ac095f5d97f9b78bdca8
+n: 1024
+k: 1
+q_min: 1000
+q_max: 20999
+sigma_s: 1.4
+sigma_e: 1.4
+max_fail_log10: -150
+threads_used: 32
+num_candidates: 2192
+elapsed_seconds: 120.003
+

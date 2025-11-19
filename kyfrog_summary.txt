@@ -1,0 +1,37 @@
+KyFrog-1024-1103-Paranoid summary
+=================================
+
+== Parameter set ==
+n                = 1024
+k                = 1
+q                = 1103
+sigma_s          = 1.4
+sigma_e          = 1.4
+alpha = sigma/q  = 0.001269265639165911
+classical_bits   = 325.3
+quantum_bits     = 325.3
+bits_per_coeff   = 11
+pk_bytes_len     = 1440
+sk_bytes_len     = 2048
+
+== Hunter runs (KyFrog Hunter) ==
+num_runs               = 16
+total_candidates       = 6638
+avg_candidates_per_run = 414.875
+min_elapsed_seconds    = 20.001
+max_elapsed_seconds    = 120.006
+avg_elapsed_seconds    = 61.253
+
+First run:
+  datetime      = 2025-11-18 08:30:09
+  q_range       = [77000, 77999]
+  num_candidates= 0
+  elapsed       = 20.001 s
+
+Last run:
+  datetime      = 2025-11-18 09:01:16
+  q_range       = [1000, 20999]
+  num_candidates= 2192
+  elapsed       = 120.003 s
+
+This file was generated automatically by kyfrog_article_plots.py.
